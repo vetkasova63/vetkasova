@@ -45,18 +45,6 @@
   }), { threshold: 0.3 });
   skillIO.observe($('.skills'));
 
-  /* project index: floating thumbnail */
-  const thumb = $('#indexThumb'), timg = $('img', thumb);
-  if (canHover) {
-    $$('#indexList a').forEach(a => {
-      a.addEventListener('mouseenter', () => { timg.src = a.dataset.thumb; thumb.classList.add('is-on'); });
-      a.addEventListener('mouseleave', () => thumb.classList.remove('is-on'));
-      a.addEventListener('mousemove', e => {
-        thumb.style.transform = `translate(${e.clientX + 30}px, ${e.clientY - 140}px) scale(1)`;
-      });
-    });
-  }
-
   /* streetlight: day / night */
   const setMode = mode => {
     sl.classList.toggle('is-night', mode === 'night');
