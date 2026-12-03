@@ -131,7 +131,8 @@ ul,ol{list-style:none}
 .toggle__pill{position:absolute;top:6px;bottom:6px;left:6px;width:calc(50% - 6px);border-radius:999px;background:var(--blue);box-shadow:0 8px 30px -6px rgba(36,72,255,.9);transition:transform .6s var(--ease)}
 .is-night .toggle__pill{transform:translateX(100%)}
 .looks--sl{grid-template-columns:repeat(5,1fr)}
-.looks--sl .look__img{background:#111a36}
+.looks--sl .look__img{background:#111a36;aspect-ratio:2/3;display:block}
+.looks--sl .look__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .looks--sl figcaption{color:#c8d0ea}
 .looks--sl figcaption span{color:var(--blue-2)}
 .streetlight.is-night .looks--sl .night{opacity:1}
