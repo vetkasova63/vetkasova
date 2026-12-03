@@ -55,16 +55,6 @@
       b.setAttribute('aria-pressed', on);
     });
   };
-  // frame takes the exact proportions of the photo being shown, so nothing is cut and nothing shows behind it
-  const fitSl = () => $$('.looks--sl .look').forEach(l => {
-    const [day, night] = $$('.look__img img', l);
-    const alt = sl.classList.contains('is-night') !== (!canHover && l.classList.contains('is-peek'));
-    const im = alt ? night : day;
-    if (im.naturalWidth) $('.look__img', l).style.aspectRatio = im.naturalWidth + ' / ' + im.naturalHeight;
-  });
-  $$('.looks--sl img').forEach(im => im.complete ? fitSl() : im.addEventListener('load', fitSl));
-  new MutationObserver(fitSl).observe(sl, { attributes: true, attributeFilter: ['class'] });
-  $$('.looks--sl .look').forEach(l => new MutationObserver(fitSl).observe(l, { attributes: true, attributeFilter: ['class'] }));
   $$('.toggle__btn', sl).forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
   $$('.looks--sl .look').forEach(l => {
     if (canHover) {

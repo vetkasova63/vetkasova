@@ -132,7 +132,7 @@ ul,ol{list-style:none}
 .is-night .toggle__pill{transform:translateX(100%)}
 .looks--sl{grid-template-columns:repeat(5,1fr)}
 .looks--sl .look__img{background:#111a36;aspect-ratio:2/3;display:block}
-.looks--sl .look__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.looks--sl .look__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .looks--sl figcaption{color:#c8d0ea}
 .looks--sl figcaption span{color:var(--blue-2)}
 .streetlight.is-night .looks--sl .night{opacity:1}
