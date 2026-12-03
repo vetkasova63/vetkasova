@@ -152,7 +152,8 @@ ul,ol{list-style:none}
 .looks--3d{grid-template-columns:repeat(5,1fr)}
 .looks--3d .look__img{background:#d9d9db}
 .looks--sport{grid-template-columns:repeat(4,1fr)}
-.looks--sport .look__img{background:#e6e7ea}
+.looks--sport .look__img{display:block;aspect-ratio:13/20;background:#c1c1c1}
+.looks--sport .look__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 
 
 /* viewer */
