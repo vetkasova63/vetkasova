@@ -90,6 +90,7 @@
       i = (n + tabs.length) % tabs.length;
       tabs.forEach((t, k) => t.classList.toggle('is-active', k === i));
       count.textContent = String(i + 1).padStart(2, '0');
+      const nm = $('.viewer__name', v); if (nm) nm.textContent = tabs[i].textContent;
       img.classList.add('is-fading');
       const src = tabs[i].dataset.src, alt = tabs[i].textContent;
       const pre = new Image();
@@ -99,7 +100,7 @@
     tabs.forEach((t, k) => t.addEventListener('click', () => show(k)));
     $$('.arrow', v).forEach(a => a.addEventListener('click', () => show(i + +a.dataset.dir)));
     img.src = tabs[0].dataset.src; img.alt = tabs[0].textContent;
-    tabs[0].classList.add('is-active');
+    tabs[0].classList.add('is-active'); { const nm = $('.viewer__name', v); if (nm) nm.textContent = tabs[0].textContent; }
     img.dataset.viewerSet = '1';
     img._viewer = { tabs, get i() { return i; } };
   });
